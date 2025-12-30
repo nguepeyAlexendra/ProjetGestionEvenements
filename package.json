@@ -1,0 +1,14 @@
+{
+  "name": "event-app",
+  "version": "1.0.0",
+  "description": "Mini application web de gestion d'évènements en TypeScript",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc --watch"
+  },
+  "author": "NGUEYEP NJOMO EMMANUELLE ALEXANDRA",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

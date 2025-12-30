@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event App</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+  
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Bienvenue sur Event App</h1>
+      <p>Découvrez, inscrivez-vous et gérez vos évènements facilement</p>
+      <div class="hero-buttons">
+        <a href="#events" class="btn">Voir les évènements</a>
+        <a href="pages/create-event.html" class="btn btn-primary">Créer un Événement</a>
+      </div>
+    </div>
+  </header>
+
+  
+  <section id="events" class="events-section">
+    <div class="section-header">
+      <h2>Nos Évènements</h2>
+      <a href="pages/create-event.html" class="btn-create">+ Créer un événement</a>
+    </div>
+
+    
+    <div class="filters-container">
+      <div class="filter-group">
+        <label for="filter-category">Filtrer par catégorie :</label>
+        <select id="filter-category">
+          <option value="">-- Toutes les catégories --</option>
+          <option value="Conférence">Conférence</option>
+          <option value="Sport">Sport</option>
+          <option value="Atelier">Atelier</option>
+          <option value="Autre">Autre</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filter-date">Filtrer par date :</label>
+        <input type="date" id="filter-date">
+      </div>
+      <button id="clear-filters" class="btn-clear">Effacer les filtres</button>
+    </div>
+
+    <div id="events-container" class="events-container"></div>
+    
+    <div id="no-events-message" class="no-events-message" style="display: none;">
+      <p>Aucun événement ne correspond à vos critères de recherche.</p>
+    </div>
+  </section>
+
+  
+  <div id="event-details-modal" class="modal">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+      <div id="event-details-content"></div>
+    </div>
+  </div>
+
+  
+  <footer>
+    <p>© 2026 ALex Event App. Tous droits réservés.</p>
+  </footer>
+
+ 
+  <script type="module" src="dist/main.js"></script>
+</body>
+</html>
